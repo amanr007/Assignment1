@@ -1,0 +1,327 @@
+ /* Custom Navbar Styling */
+
+                body {
+            
+            padding-top: 100px; 
+        }
+
+        /* Agar aap sirf index.html ko theek karna chahte hain toh index.html mein ek specific class use karein */
+        .main-content {
+            margin-top: 100px;
+        }
+
+
+        #mainNavbar {
+            background: linear-gradient(90deg, #2c1b12 0%, #4a3728 100%); /* Coffee-inspired gradient */
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        #mainNavbar.scrolled {
+            background: #2c1b12; /* Solid color when scrolled */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar-brand {
+            font-family: 'Arial', sans-serif;
+            font-size: 1.8rem;
+            color: #f4e9d8 !important; /* Creamy coffee color */
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            color: #e6b800 !important; /* Golden hover effect */
+        }
+
+        .nav-link {
+            color: #f4e9d8 !important;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            transition: color 0.3s ease, transform 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: #e6b800 !important;
+            transform: translateY(-2px);
+        }
+
+        .dropdown-menu {
+            background-color: #4a3728; /* Dark coffee tone */
+            border-radius: 8px;
+            padding: 0.5rem 0;
+            min-width: 200px;
+        }
+
+        .dropdown-item {
+            color: #f4e9d8;
+            padding: 0.75rem 1.5rem;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .dropdown-item:hover {
+            background-color: #e6b800;
+            color: #2c1b12;
+        }
+
+        .btn-cta {
+            background-color: #e6b800; /* Golden button */
+            color: #2c1b12 !important;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-cta:hover {
+            background-color: #d4a700;
+            transform: scale(1.05);
+        }
+
+        .navbar-toggler {
+            border-color: #f4e9d8;
+        }
+
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(244, 233, 216, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 991px) {
+            .navbar-nav {
+                padding: 1rem;
+                background-color: #2c1b12;
+                border-radius: 8px;
+            }
+
+            .nav-item {
+                margin: 0.5rem 0;
+            }
+
+            .btn-cta {
+                display: inline-block;
+                margin: 0.5rem 1rem;
+            }
+        }
+
+        /* --- Hero Section Styling --- */
+/* --- Background Video Styling --- */
+.hero-video {
+    /* Set the video to cover the entire parent section */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 1; /* Place it low so content goes over it */
+    transform: translate(-50%, -50%); /* Center the video perfectly */
+}
+
+/* Ensure the hero section is positioned correctly and has height */
+#hero-section {
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden; /* Hide any parts of the video that go outside the section */
+    position: relative; /* Must be relative for the video's absolute positioning */
+}
+
+/* Overlay for text readability (Very Important) */
+#hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Dark overlay */
+    z-index: 2; /* Must be above the video (1) but below the content (3) */
+}
+
+/* Ensure content is on top */
+.hero-content {
+    z-index: 3;
+}
+
+/* USP Hero Section styling starts */
+
+.concept-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: var(--card-bg, #f8f9fa); /* Dark Mode variable support */
+    transition: transform 0.3s ease;
+}
+
+.concept-card:hover {
+    transform: translateY(-5px); /* Subtle lift on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+
+/* USP Hero Section styling ends */
+
+/* Custom CSS for Featured Menu Cards  starts*/
+
+.featured-card {
+    border: none;
+    border-radius: 12px; /* Soft rounded corners */
+    overflow: hidden; /* Ensure image fits perfectly */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--card-bg, white); /* Light/Dark Mode support */
+}
+
+.featured-card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important; /* Stronger shadow */
+}
+
+.featured-card .card-img-top {
+    height: 250px; 
+    object-fit: cover; 
+}
+
+.featured-card .card-body {
+    padding: 20px;
+}
+
+/* Custom CSS for Featured Menu Cards ends */
+
+
+
+/* Custom CSS for Testimonial Card starts */
+
+.testimonial-box {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.testimonial-box img {
+  border: 2px solid #6F4E37;
+  object-fit: cover;
+}
+
+.stars {
+  color: #FFD700;
+  font-size: 1.1rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%);
+}
+
+
+
+/* Custom CSS for Testimonial Card ends */
+
+/* Burger teaser inde.html starts */
+#build-burger .card {
+  background-color: #ffffff;
+  border-color: #6f4e37;
+}
+#build-burger .form-select {
+  border-color: #6f4e37;
+}
+#build-burger img {
+  border: 2px solid #6f4e37;
+}
+body.dark #build-burger .card {
+  background-color: #1e1e1e;
+  border-color: #ffffff;
+}
+body.dark #build-burger .form-select {
+  background-color: #2c2c2c;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+body.dark #build-burger img {
+  border: 2px solid #ffffff;
+}
+body.dark #build-burger h2,
+body.dark #build-burger .text-muted,
+body.dark #build-burger .form-label {
+  color: #ffffff !important;
+}
+/* Burger teaser inde.html ends */
+
+
+/* coffee teaser inde.html ends */
+
+#coffee-spotlight .coffee-card {
+  background-color: #ffffff;
+  border-color: #6f4e37;
+  position: relative;
+  overflow: hidden;
+}
+#coffee-spotlight .coffee-img-container {
+  position: relative;
+}
+#coffee-spotlight .coffee-img-container img {
+  border: 2px solid #6f4e37;
+  transition: transform 0.3s ease;
+}
+#coffee-spotlight .coffee-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+#coffee-spotlight .coffee-card:hover img {
+  transform: scale(1.1);
+}
+#coffee-spotlight .coffee-card:hover .coffee-overlay {
+  opacity: 1;
+}
+body.dark #coffee-spotlight .coffee-card {
+  background-color: #1e1e1e;
+  border-color: #ffffff;
+}
+body.dark #coffee-spotlight .coffee-img-container img {
+  border: 2px solid #ffffff;
+}
+body.dark #coffee-spotlight h2,
+body.dark #coffee-spotlight h5,
+body.dark #coffee-spotlight .text-muted {
+  color: #ffffff !important;
+}
+
+/* coffee teaser index.html ends */
+
+/* counter teaser index.html starts */
+
+#event-teaser .card {
+  background-color: #ffffff;
+  border-color: #6f4e37;
+}
+#event-teaser img {
+  border: 2px solid #6f4e37;
+}
+#event-teaser .countdown span {
+  color: #6f4e37;
+}
+body.dark #event-teaser .card {
+  background-color: #1e1e1e;
+  border-color: #ffffff;
+}
+body.dark #event-teaser img {
+  border: 2px solid #ffffff;
+}
+body.dark #event-teaser .countdown span {
+  color: #ffffff;
+}
+body.dark #event-teaser h2,
+body.dark #event-teaser h5,
+body.dark #event-teaser .text-muted {
+  color: #ffffff !important;
+}
+
+/* counter teaser index.html ends */

@@ -1,0 +1,7 @@
+.carousel-item{
+    height: 600px;
+    width: 100%;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-size: cover;
+}

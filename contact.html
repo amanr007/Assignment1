@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./stylesheets/index.css">
+    <link rel="stylesheet" href="./stylesheets/carousel.css">
+    <link rel="stylesheet" href="./stylesheets/contact.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    
+    
+</head>
+<body>
+      <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-5 px-lg-2">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">The Stack & Sip</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavContent" aria-controls="navbarNavContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-uppercase" href="burgers.html" id="burgersDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Burgers
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg" aria-labelledby="burgersDropdown">
+                            <li><a class="dropdown-item" href="classicburger.html">Classic Stacks</a></li>
+                            <li><a class="dropdown-item" href="gourmetburger.html">Gourmet Creations</a></li>
+                            <li><a class="dropdown-item" href="veganburger.html">Pure Vegan</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-uppercase" href="coffee.html" id="coffeeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Coffee
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg" aria-labelledby="coffeeDropdown">
+                            <li><a class="dropdown-item" href="espresso.html">Espresso Bar</a></li>
+                            <li><a class="dropdown-item" href="coldBrew.html">Cold & Iced Brews</a></li>
+                            <li><a class="dropdown-item" href="specialityCoffe.html">Signature Mixes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="about.html">Our Roots</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="contact.html">Visit Us</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <!-- <a href="#" class="btn btn-cta text-uppercase">Order Now</a> -->
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact and iframe section starts here -->
+
+    <section class="py-5" data-aos="fade-up">
+    <div class="container">
+        <div class="row g-4">
+            
+            <div class="col-lg-8">
+                <div class="p-4 border rounded shadow-sm bg-light">
+                    <h2 class="mb-4">Contact Us</h2>
+                    <p>Use the form here to send us a message, or see our location on the map.</p>
+                    <form>
+                        <div class="mb-3"><input type="text" class="form-control" placeholder="Your Name"></div>
+                        <div class="mb-3"><input type="email" class="form-control" placeholder="Your Email"></div>
+                        <div class="mb-3"><textarea class="form-control" rows="3" placeholder="Your Message" style="resize: none;"></textarea></div>
+                        <button type="submit" class="btn btn-warning text-dark fw-bold ">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <h2 class="mb-4 d-lg-none">Our Location</h2> 
+                <div class="p-4 border rounded shadow-sm h-100" style="background-color: #f8f9fa;">
+                    
+                    <div class="ratio ratio-16x9">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111242.45522744315!2d78.25752185!3d30.1030138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390929288f5539e7%3A0x6a2c3004f1412015!2sRishikesh%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1660143890204" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Google Map of Rishikesh"
+                        ></iframe>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Contact and iframe section ends here -->
+
+    <!-- accordio starts -->
+
+    <section class="container my-5" data-aos="fade-up">
+        <h2 class="text-center">FAQS..!</h2>
+        <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        What are your opening hours ?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Temporibus, praesentium minus ipsum nisi fuga harum cupiditate deserunt inventore accusamus, qui facilis aliquid quibusdam molestias sint laborum amet aut voluptates. Dicta?
+        Eius modi enim impedit, eos fugit sit dicta magni doloribus rem odio vitae. Rem deserunt perspiciatis, praesentium explicabo nemo facilis totam saepe. Voluptate deleniti repellendus quod error molestias sequi doloribus.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Do you offer delivery services ?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ex error autem harum, laborum officia nisi unde porro. Repellat numquam similique temporibus rem quia, voluptates odio, fugiat corrupti dolores minima et.
+        Impedit aperiam, quaerat eos beatae non id atque modi quas commodi sunt officiis libero, sequi voluptatibus eligendi illum molestiae fugiat est qui doloremque perferendis dolore nobis excepturi labore! Sequi, reprehenderit.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Are your all burgers vegan ?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt expedita error exercitationem eius quidem nisi, ut inventore cumque excepturi vero hic ipsa veniam voluptas vitae eos? Laudantium aut sed veritatis.
+        Omnis quisquam, ullam minima labore in ducimus ut! Earum fugit rerum quo aperiam inventore beatae debitis repudiandae, explicabo doloremque distinctio! Recusandae corporis impedit eligendi autem vel minus possimus dignissimos dolores.
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    </section>
+    <!-- accordion endss -->
+
+    <!-- operating hours section starts -->
+
+    <section id="hours" class="container my-5 py-5" data-aos="fade-up">
+  <h2 class="text-center mb-4" style="color: #6F4E37;">Our Hours</h2>
+  <div class="row justify-content-center">
+    <div class="col-lg-6">
+      <div class="card shadow-sm text-center">
+        <div class="card-body">
+          <i class="bi bi-clock-fill fa-3x mb-3" style="color: #6F4E37;"></i>
+          <h5 class="fw-bold text-uppercase">When We’re Open</h5>
+          <ul class="list-unstyled text-muted">
+            <li>Monday - Saturday: 8 AM - 8 PM</li>
+            <li>Sunday: 10 AM - 6 PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- operating hours section ends -->
+
+    <!-- Ambeiance gallery starts -->
+
+    <section id="gallery" class="container my-5 py-5" data-aos="fade-up">
+  <h2 class="text-center mb-4" style="color: #6F4E37;">Our Vibe</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="./images/ambiance1.jpeg" class="card-img-top" alt="Cozy Seating" style="height: 200px; object-fit: cover;">
+        <div class="card-body text-center">
+          <p class="text-muted">Cozy Seating Area</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="./images/ambiance2.jpeg" class="card-img-top" alt="Barista at Work" style="height: 200px; object-fit: cover;">
+        <div class="card-body text-center">
+          <p class="text-muted">Crafting Your Coffee</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="./images/ambiance3.jpeg" class="card-img-top" alt="Vegan Burger" style="height: 200px; object-fit: cover;">
+        <div class="card-body text-center">
+          <p class="text-muted">Fresh Veggie Burgers</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center mt-4">
+    <a href="contact.html#contact-form" class="btn btn-brown rounded-pill text-white " style="background-color: #6F4E37;">Book a Table</a>
+  </div>
+</section>
+
+
+    <!-- Ambeiance gallery endss -->
+
+    <!-- reservation section starts  -->
+
+    <section class="reservation" data-aos="fade-up">
+
+        <section id="reservation" class="container my-5 py-5">
+  <h2 class="text-center mb-4" style="color: #6F4E37;">Reserve Your Spot</h2>
+  <div class="row justify-content-center">
+    <div class="col-lg-6">
+      <form id="reservationForm" novalidate>
+        <div class="mb-3">
+          <label for="res-name" class="form-label">Name</label>
+          <input type="text" class="form-control rounded" id="res-name" required>
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+        <div class="mb-3">
+          <label for="res-date" class="form-label">Date</label>
+          <input type="date" class="form-control rounded" id="res-date" required>
+          <div class="invalid-feedback">Please select a date.</div>
+        </div>
+        <div class="mb-3">
+          <label for="res-time" class="form-label">Time</label>
+          <input type="time" class="form-control rounded" id="res-time" required>
+          <div class="invalid-feedback">Please select a time.</div>
+        </div>
+        <div class="mb-3">
+          <label for="res-guests" class="form-label">Number of Guests</label>
+          <input type="number" class="form-control rounded" id="res-guests" min="1" required>
+          <div class="invalid-feedback">Please enter the number of guests.</div>
+        </div>
+        <button type="submit" class="btn btn-brown w-100">Reserve Table</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+    </section>
+     
+    <!-- reservation section ends  -->
+    
+
+    <!-- Footer starts -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container px-4 px-lg-5">
+            <div class="row">
+                <!-- Quick Links -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="text-warning text-uppercase fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="burgers.html" class="text-light text-decoration-none">Burgers</a></li>
+                        <li><a href="coffee.html" class="text-light text-decoration-none">Coffee</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">Our Roots</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Visit Us</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="col-md-6 text-md-end">
+                    <h5 class="text-warning text-uppercase fw-bold mb-3">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>123 Coffee St, Brew City</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i>(123) 456-7890</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i>info@stackandsip.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-3 border-top border-secondary pt-3">
+                <p class="mb-0 text-light">&copy; 2025 The Stack & Sip. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer ends-->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+    AOS.init();
+</script>
+
+</body>
+</html>

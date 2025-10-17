@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./stylesheets/index.css">
+    
+</head>
+<body>
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-5 px-lg-2">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">The Stack & Sip</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavContent" aria-controls="navbarNavContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-uppercase" href="burgers.html" id="burgersDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Burgers
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg" aria-labelledby="burgersDropdown">
+                            <li><a class="dropdown-item" href="classicburger.html">Classic Stacks</a></li>
+                            <li><a class="dropdown-item" href="gourmetburger.html">Gourmet Creations</a></li>
+                            <li><a class="dropdown-item" href="veganburger.html">Pure Vegan</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-uppercase" href="coffee.html" id="coffeeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Coffee
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-lg" aria-labelledby="coffeeDropdown">
+                            <li><a class="dropdown-item" href="espresso.html">Espresso Bar</a></li>
+                            <li><a class="dropdown-item" href="coldBrew.html">Cold & Iced Brews</a></li>
+                            <li><a class="dropdown-item" href="specialityCoffe.html">Signature Mixes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="about.html">Our Roots</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-uppercase" href="contact.html">Visit Us</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <!-- <a href="#" class="btn btn-cta text-uppercase">Order Now</a> -->
+                    </li>
+                    <li class="nav-item d-flex align-items-center ms-lg-3 me-3">
+                       
+   
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero section  starts --> 
+
+    <section id="hero-section" class="d-flex align-items-center justify-content-center text-center text-white position-relative">
+    
+    <video playsinline autoplay muted loop class="hero-video">
+        <source src="./videos/cofeeForHeroSection.mp4" type="video/mp4">
+        <source src="path/to/your/video.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-content">
+        <h1 class="display-1 fw-bolder mb-3 text-uppercase">The Stack & Sip</h1>
+        <p class="lead mb-4">Where Plants Meet Perfection.</p>
+        </div>
+    
+</section>
+    
+  <!-- Hero section  ends --> 
+
+  <!--  Burger teaser starts -->
+
+  <section id="build-burger" class="container my-5 py-5 text-center">
+  <h2 class="mb-4" style="color: #6F4E37;" data-aos="fade-up">Build Your Dream Burger</h2>
+  <p class="text-muted mb-4" data-aos="fade-up" data-aos-delay="100">Try our interactive tool to craft your perfect plant-based burger!</p>
+  <div class="row justify-content-center">
+    <div class="col-lg-6">
+      <div class="card shadow-sm" data-aos="fade-up" data-aos-delay="200">
+        <div class="card-body">
+          <img src="./images/classiccheesebuger.jpg" id="burger-image" class="img-fluid mb-3" alt="Custom Burger" style="height: 200px; object-fit: cover; border: 2px solid #6f4e37;">
+          <div class="mb-3">
+            <label for="patty" class="form-label">Choose Patty</label>
+            <select class="form-select rounded" id="patty">
+              <option value="black-bean">Black Bean</option>
+              <option value="mushroom">Portobello Mushroom</option>
+              <option value="lentil">Spiced Lentil</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="topping" class="form-label">Add Topping</label>
+            <select class="form-select rounded" id="topping">
+              <option value="avocado">Avocado</option>
+              <option value="lettuce">Crisp Lettuce</option>
+              <option value="tomato">Heirloom Tomato</option>
+            </select>
+          </div>
+          <p id="burger-description" class="text-muted">Black Bean Patty with Avocado</p>
+          <a href="burgers.html" class="btn btn-brown mt-3">Create Your Own</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!--  Burger teaser endss -->
+
+
+  <!--  coffee teaser starts -->
+
+  <section id="coffee-spotlight" class="container my-5 py-5">
+  <h2 class="text-center mb-4" style="color: #6F4E37;" data-aos="fade-up">Our Coffee Creations</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 coffee-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="coffee-img-container">
+          <img src="./images/espresso.jpeg" class="card-img-top" alt="House Blend" style="height: 200px; object-fit: cover;">
+          <div class="coffee-overlay">
+            <p class="text-white">Rich and bold with caramel notes.</p>
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="fw-bold text-uppercase">House Blend</h5>
+          <p class="text-muted">A smooth, everyday favorite.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 coffee-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="coffee-img-container">
+          <img src="./images/carameldream.jpg" class="card-img-top" alt="Ethiopian Single-Origin" style="height: 200px; object-fit: cover;">
+          <div class="coffee-overlay">
+            <p class="text-white">Bright with floral and citrus hints.</p>
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="fw-bold text-uppercase">Ethiopian Single-Origin</h5>
+          <p class="text-muted">A vibrant, fruity delight.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 coffee-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="coffee-img-container">
+          <img src="./images/coldrew.jpeg" class="card-img-top" alt="Cold Brew" style="height: 200px; object-fit: cover;">
+          <div class="coffee-overlay">
+            <p class="text-white">Smooth and refreshing.</p>
+          </div>
+        </div>
+        <div class="card-body text-center">
+          <h5 class="fw-bold text-uppercase">Cold Brew</h5>
+          <p class="text-muted">Perfect for a hot day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center mt-4">
+    <a href="coffee.html" class="btn btn-brown" data-aos="fade-up">Discover Our Coffee</a>
+  </div>
+</section>
+
+
+  <!--  coffee teaser endss -->
+
+  <!-- counter teaser starts -->
+
+  <section id="event-teaser" class="container my-5 py-5 text-center">
+  <h2 class="mb-4" style="color: #6F4E37;" data-aos="fade-up">Join Our Next Event</h2>
+  <div class="row justify-content-center">
+    <div class="col-lg-6">
+      <div class="card shadow-sm" data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/veganclassic.jpg" class="card-img-top" alt="Vegan Burger Tasting" style="height: 200px; object-fit: cover; border: 2px solid #6f4e37;">
+        <div class="card-body">
+          <h5 class="fw-bold text-uppercase">Vegan Burger Tasting</h5>
+          <p class="text-muted">November 1, 2025 | 6 PM</p>
+          <div id="countdown" class="d-flex justify-content-center mb-3">
+            <div class="mx-2">
+              <span class="fw-bold fs-3" id="days">00</span>
+              <p class="text-muted small">Days</p>
+            </div>
+            <div class="mx-2">
+              <span class="fw-bold fs-3" id="hours">00</span>
+              <p class="text-muted small">Hours</p>
+            </div>
+            <div class="mx-2">
+              <span class="fw-bold fs-3" id="minutes">00</span>
+              <p class="text-muted small">Minutes</p>
+            </div>
+            <div class="mx-2">
+              <span class="fw-bold fs-3" id="seconds">00</span>
+              <p class="text-muted small">Seconds</p>
+            </div>
+          </div>
+          <a href="visit.html#reservation" class="btn btn-brown">Reserve Your Spot</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- counter teaser ends -->
+
+  <!-- USP section of Website starts -->
+
+    <section class="container my-5 py-5">
+    <div class="row text-center mb-5">
+        <div class="col-lg-8 mx-auto">
+            <h2 class="display-5 fw-bold mb-3" style="color: #6F4E37;">
+                Crafted. Plant-Powered. Perfect.
+            </h2>
+            <p class="lead text-muted">
+                We believe delicious food shouldn't compromise on flavor or ethics. Discover the joy of gourmet veggie burgers paired with specialty coffee that fuels your day.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-4 text-center">
+        
+        <div class="col-md-6">
+            <div class="p-4 h-100 concept-card shadow-sm " >
+                <i class="fas fa-seedling fa-3x mb-3" style="color: #6F4E37;"></i>
+                <h3 class="fw-bold text-uppercase">The Stack: Gourmet Veggie</h3>
+                <p>
+                   Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, animi ducimus perspiciatis earum, quod molestiae voluptatibus excepturi deleniti sint temporibus nesciunt. Tempora optio fugit voluptate, necessitatibus nemo unde nobis temporibus!
+                   Nemo nam perspiciatis commodi quae laborum quasi illo velit vel doloribus est quas, enim quaerat at explicabo optio voluptatum iusto autem mollitia sunt ullam sequi officia accusamus sed? Corporis, vero?
+                </p>
+                <a href="burgers.html" class="btn btn-outline-brown mt-3">See Our Burgers</a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="p-4 h-100 concept-card shadow-sm" ">
+                <i class="fas fa-coffee fa-3x mb-3" style="color: #6F4E37;"></i>
+                <h3 class="fw-bold text-uppercase">The Sip: Specialty Brews</h3>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Impedit laudantium excepturi at fugit aliquid est non numquam, sed, cum aut eligendi repellendus magnam mollitia tempora velit harum temporibus dignissimos? Accusantium!
+                    Accusantium commodi eaque aliquam atque aperiam obcaecati. Laudantium tempore obcaecati iste, vel et repellendus voluptates aperiam harum, sunt blanditiis eum nam iusto minus assumenda praesentium aliquid, sequi sit accusamus ullam.
+                </p>
+                <a href="coffee.html" class="btn btn-outline-brown mt-3">Discover Our Sips</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+  <!-- USP section of Website ends -->
+
+    <!-- Featured Stacks & Sips Showcase section starts  -->
+
+    <section class="container my-5 py-5">
+    <div class="row text-center mb-5">
+        <div class="col-lg-8 mx-auto">
+            <h2 class="display-6 fw-bold text-uppercase" style="color: #6F4E37;">
+                Our Must-Try: Featured Hits
+            </h2>
+            <p class="lead text-muted">
+                Don't know where to start? Here are the community's favorite stacks and sips, crafted for perfection.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+        
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg featured-card">
+                <img src="images/mushburger.jpeg" class="card-img-top" alt="Featured Gourmet Veggie Burger">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold text-uppercase" style="color: #6F4E37;">Mushroom Medley</h5>
+                    <p class="card-text text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum ipsum quia quo sit autem dolorum voluptate magni corporis earum veritatis, nihil, voluptas molestias saepe corrupti suscipit obcaecati dolor beatae officiis?</p>
+                    <a href="veganburger.html" class="btn btn-brown mt-2">See Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg featured-card">
+                <img src="images/classiccheesebuger.jpg" class="card-img-top" alt="Featured Nitro Cold Brew Coffee">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold text-uppercase" style="color: #6F4E37;">Classic Cheese Burger</h5>
+                    <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum quidem laboriosam perspiciatis nihil tempore architecto optio exercitationem consequatur, et, facere quisquam deleniti hic rem nisi consectetur repellat ducimus assumenda sit.</p>
+                    <a href="classicburger.html" class="btn btn-brown mt-2">Try Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 shadow-lg featured-card">
+                <img src="images/capuucino.jpeg" class="card-img-top" alt="Featured Seasonal Vegan Item">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold text-uppercase" style="color: #6F4E37;">Cappucino</h5>
+                    <p class="card-text text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa quae sunt voluptas velit cum molestias eligendi illo pariatur! Laboriosam libero sunt nemo ipsa ex, veritatis aut soluta nisi saepe voluptate?</p>
+                    <a href="espresso.html" class="btn btn-brown mt-2">Order This Sip</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Featured Stacks & Sips Showcase section ends  -->
+
+    <!-- User Testimonial section starts -->
+
+    <section class="container my-5 py-5 ">
+    <h2 class="text-center mb-4" style="color:#6F4E37;">What Our Customers Say</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-warning">
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner" id="testimonialCarouselInner">
+            <!-- Testimonials injected by JS -->
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- User Testimonial section ends -->
+
+    <!-- Footer starts -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container px-4 px-lg-5">
+            <div class="row">
+                <!-- Quick Links -->
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="text-warning text-uppercase fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="burgers.html" class="text-light text-decoration-none">Burgers</a></li>
+                        <li><a href="coffee.html" class="text-light text-decoration-none">Coffee</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">Our Roots</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Visit Us</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="col-md-6 text-md-end">
+                    <h5 class="text-warning text-uppercase fw-bold mb-3">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>123 Ganga path Tapovan, Rishikesh</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i>(123) 456-7890</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i>info@stackandsip.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-3 border-top border-secondary pt-3">
+                <p class="mb-0 text-light">&copy; 2025 The Stack & Sip. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer ends-->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+   
+    <script src="./js/index.js"></script>
+    
+</body>
+</html>
